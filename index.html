@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#2b6a5c">
+<title>My Day</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon-192.png">
+<link rel="apple-touch-icon" href="icon-192.png">
+<script>
+// Opened from the app icon: go straight to My Day. Opened in a browser tab: show how to install it.
+const HOME = 'https://claude.ai/artifact/QUVjtrHNM5BoMFK39PPNbY';
+if (location.search.startsWith('?go') || matchMedia('(display-mode: standalone)').matches) location.replace(HOME);
+</script>
+<style>
+body { margin: 0; min-height: 100vh; display: grid; place-content: center; justify-items: center; gap: 18px; padding: 24px; box-sizing: border-box; font: 17px/1.5 system-ui, sans-serif; color: #1f2f29; background: #fff; text-align: center; }
+img { width: 128px; height: 128px; border-radius: 50%; }
+h1 { margin: 0; font-size: 28px; } p { margin: 0; max-width: 22em; }
+a { color: #1f5a47; font-weight: 600; }
+</style>
+</head>
+<body>
+<img src="icon-192.png" alt="">
+<h1>My Day</h1>
+<p>In Chrome, tap the three dots, then <b>Install and create shortcut</b>, then <b>Install</b>.</p>
+<p><a href="https://claude.ai/artifact/QUVjtrHNM5BoMFK39PPNbY">Open My Day</a></p>
+</body>
+</html>
